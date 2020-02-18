@@ -1,1 +1,4 @@
-Welcome to the scoreboard wiki!
+Welcome to the ClimbLive wiki!
+
+* [[Installation]]
+* [[Upcoming Events]]
