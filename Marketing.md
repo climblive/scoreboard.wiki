@@ -1,0 +1,1 @@
+The purpose of this page is to start writing some marketing text to be used the upcoming updated main page.
