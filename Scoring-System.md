@@ -19,18 +19,18 @@ A scoring constraint determines if the point value for a problem should be added
 | Constraint | Description |
 |------------|-------------|
 | `top(x)` | Problem is one of the top x problems ordered by point value. |
-| `flash()` | Problem was flashed, i.e. count only flashes. |
+| `flash()` | Count only flashes. |
 
 ## Scoring Properties
 
 Other properties affects the presentation of the scores on the scorecard and the scoreboard.
 
-| Properties | Optional | Description |
-|------------|----------|-------------|
-| `description` | No | Short description like "Qualifying" that is rendered on scorecard.
-| `qualifyingPlacement` | Yes | Minimum placement for a contender to be included on scoreboard, e.g. 5.
-| `scoreboardHeader` | No | Short header to be shown above the contenders on the scoreboard.
-| `layoutWeight` | No | Used for sorting scores.
+| Properties | Optional | Description | Example |
+|------------|----------|-------------|---------|
+| `description` | No | Short description that is rendered on scorecard. | Qualifying |
+| `qualifyingPlacement` | Yes | Minimum placement for a contender to be included on scoreboard. | 5 |
+| `scoreboardHeader` | No | Short header to be shown above the contenders on the scoreboard. | Finalists |
+| `layoutWeight` | No | Used for sorting scores. | 1 |
 
 ## JSON
 
