@@ -27,7 +27,7 @@ Other properties affects the presentation of the scores on the scorecard and the
 
 | Properties | Optional | Description |
 |------------|----------|-------------|
-| ``description` | No | Short description like "Qualifying" that is rendered on scorecard.
+| `description` | No | Short description like "Qualifying" that is rendered on scorecard.
 | `qualifyingPlacement` | Yes | Minimum placement for a contender to be included on scoreboard, e.g. 5.
 | `scoreboardHeader` | No | Short header to be shown above the contenders on the scoreboard.
 | `layoutWeight` | No | Used for sorting scores.
