@@ -41,14 +41,12 @@ The scorings for each contender are retrieved as a list:
  {
    "scoringId": 250,
    "placement": 12,
-   "score": 150,
-   "onScoreboard": false,
+   "score": 150
  },
  {
     "scoringId": 251,
     "placement": 2,
-    "score": 1650,
-    "onScoreboard": true,
+    "score": 1650
  }
 ]
 ```
