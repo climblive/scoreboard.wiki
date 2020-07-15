@@ -25,11 +25,11 @@ A scoring constraint determines if the point value for a problem should be added
 
 Other properties affects the presentation of the scores on the scorecard and the scoreboard.
 
-| Properties | Optional | Description | Example |
+| Properties | Mandatory | Description | Example |
 |------------|----------|-------------|---------|
-| `description` | No | Short description that is rendered on scorecard. | Qualifying |
-| `qualifyingPlacement` | Yes | Minimum placement for a contender to be included on scoreboard. | 5 |
-| `scoreboardHeader` | No | Short header to be shown above the contenders on the scoreboard. | Finalists |
+| `description` | Yes | Short description for the score that can be shown on the scorecard. | Qualifying |
+| `qualifyingPlacement` | No | Minimum placement for a contender to be included on scoreboard. | 5 |
+| `scoreboardHeader` | Yes | Short header to be shown above the contenders on the scoreboard. | Finalists |
 | `layoutWeight` | No | Used for sorting scores. | 1 |
 
 ## JSON
