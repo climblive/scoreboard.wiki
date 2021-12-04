@@ -40,6 +40,7 @@ Add the nginx templates and enable the sites.
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/sites-available/api.climblive.app -P /etc/nginx/sites-available
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/sites-available/climblive.app -P /etc/nginx/sites-available
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/options-ssl.conf -P /etc/nginx
+    wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/snippets/gzip.conf -P /etc/nginx/snippets
     ln -s /etc/nginx/sites-available/climblive.app /etc/nginx/sites-enabled
     ln -s /etc/nginx/sites-available/*.climblive.app /etc/nginx/sites-enabled
 
