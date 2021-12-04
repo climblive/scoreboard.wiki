@@ -78,3 +78,9 @@ Copy the `deployer.sh` script to `/root` and the `deployer.service` systemd file
     systemctl enable deployer
     systemctl start deployer
     
+## Backups
+
+Cron jobs for nightly database backups to Google Drive.
+
+    0 5 * * * /bin/bash -c 'mysqldump --no-create-info --lock-tables=false scoreboard | bzip2 -c > /root/backups/climblive_`date +"\%Y\%m\%d_\%H\%M\%S"`.sql.bz2'
+    0 6 * * * rclone sync /root/backups remote:backups
