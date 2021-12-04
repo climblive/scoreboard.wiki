@@ -72,6 +72,9 @@ In order for Travis CI to automatically deploy builds to the server we need to c
     
 Copy the `deployer.sh` script to `/root` and the `deployer.service` systemd file into `/etc/systemd/system`.
 
+    wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/deployer.sh -P /root
+    chmod u+x /root/deployer.sh
+    wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/systemd/deployer.service -P /etc/systemd/system
     systemctl enable deployer
     systemctl start deployer
     
