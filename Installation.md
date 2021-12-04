@@ -68,6 +68,7 @@ In order for Travis CI to automatically deploy builds to the server we need to c
     adduser --disabled-password travis
     sudo -utravis mkdir -p /home/travis/uploads /home/travis/.ssh
     sudo -utravis echo "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAANNV4RiGEXlNlBYTTzjEMrsNNxS+Xx0ANtc5lRCSCHL2fmm+hGO4pImr2LiYd1dPdtxWF0z/Nrbsp7THHVaZQJhQDbdBhSD+ex1+IWrQr8ZTgYkvfq9/Kf3rxLwTXLbMnZA25vHQ+Wp1t/KVUCGqm4E16V5zL/aDsAXuYNGr0O5k3NdQ== travis" > /home/travis/.ssh/authorized_keys
+    chown travis:travis /home/travis/.ssh/authorized_keys
     
 Copy the `deployer.sh` script to `/root` and the `deployer.service` systemd file into `/etc/systemd/system`.
 
