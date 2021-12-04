@@ -34,7 +34,7 @@ jdbc.password = secretpassword
 
 ## Nginx
 
-Add the nginx templates and enable the sites.
+Download the nginx templates and enable the sites.
     
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/sites-available/admin.climblive.app -P /etc/nginx/sites-available
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/nginx/sites-available/api.climblive.app -P /etc/nginx/sites-available
@@ -53,7 +53,7 @@ Run certbot and choose to enable HTTPS for all sites. Choose to **not** create r
 
 ## Systemd
 
-Copy the `climblive.service` systemd file into `/etc/systemd/system`.
+Download the `climblive.service` systemd file into `/etc/systemd/system`.
 
     wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/systemd/climblive.service -P /etc/systemd/system
     systemctl enable climblive
