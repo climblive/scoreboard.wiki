@@ -36,6 +36,7 @@ jdbc.password = secretpassword
 
 Add the nginx templates to `/etc/nginx/sites-available` and enable the sites.
     
+    ln -s /etc/nginx/sites-available/climblive.app /etc/nginx/sites-enabled
     ln -s /etc/nginx/sites-available/*.climblive.app /etc/nginx/sites-enabled
     mv /root/snippets/gzip.conf /etc/nginx/snippets/
 
