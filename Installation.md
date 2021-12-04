@@ -48,7 +48,7 @@ Add the nginx templates and enable the sites.
     
 Run certbot and choose to enable HTTPS for all sites. Choose to **not** create redirects since those are already in the templates.
     
-    certbot --nginx
+    certbot --nginx --register-unsafely-without-email
 
 ## Systemd
 
