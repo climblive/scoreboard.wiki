@@ -53,6 +53,7 @@ Run certbot and choose to enable HTTPS for all sites. Choose to **not** create r
 
 Copy the `climblive.service` systemd file into `/etc/systemd/system`.
 
+    wget https://raw.githubusercontent.com/climblive/scoreboard/develop/conf/systemd/climblive.service -P /etc/systemd/system
     systemctl enable climblive
     systemctl start climblive
     
