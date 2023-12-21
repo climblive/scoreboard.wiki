@@ -16,7 +16,6 @@ Create the database and an SQL user with the required permissions.
     
     MariaDB [(none)]> CREATE DATABASE climblive;
     MariaDB [(none)]> USE climblive;
-    MariaDB [climblive]> SOURCE scoreboard.sql
     MariaDB [climblive]> CREATE USER 'climblive'@'localhost' IDENTIFIED BY 'secretpassword';
     MariaDB [climblive]> GRANT ALL PRIVILEGES ON climblive.* TO 'climblive'@'localhost';
     
