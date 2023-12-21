@@ -69,7 +69,7 @@ In order for Travis CI to automatically deploy builds to the server we need to c
     
     adduser --disabled-password travis
     sudo -utravis mkdir -p /home/travis/uploads /home/travis/.ssh
-    sudo -utravis echo "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAANNV4RiGEXlNlBYTTzjEMrsNNxS+Xx0ANtc5lRCSCHL2fmm+hGO4pImr2LiYd1dPdtxWF0z/Nrbsp7THHVaZQJhQDbdBhSD+ex1+IWrQr8ZTgYkvfq9/Kf3rxLwTXLbMnZA25vHQ+Wp1t/KVUCGqm4E16V5zL/aDsAXuYNGr0O5k3NdQ== travis" > /home/travis/.ssh/authorized_keys
+    sudo -utravis echo "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBADG0A1FhAJF7e7TQ3Pg1MkFTb91JM1LaJ72LBCw6OkqvREBtF13Tv2C3qRcMjE0Ru3ermHba7F85GHDb3L5RFtGJQDhplxt8LaDfG7sk2n4Xh6++gZQcxjRlvJaAihRaZnas7KJ5DlFPalJ84qnScb49OiMAzWf3Yngn+FiLXaGCndB5g== github" > /home/travis/.ssh/authorized_keys
     chown travis:travis /home/travis/.ssh/authorized_keys
     
 Copy the `deployer.sh` script to `/root` and the `deployer.service` systemd file into `/etc/systemd/system`.
